@@ -18,22 +18,16 @@
 固定退出码（0 无阻断 / 1 有阻断 / 2 输入不合法 / 3 契约违约）、确定性 JSON 输出、
 器官不得自带 CLI 与输出排版。
 
-## 其它公开项目
+## 已归档项目（只读保留，不再活跃维护）
 
 | 项目 | 一句话 |
 |---|---|
-| [hard-math-solution-auditor](https://github.com/yuluo554/hard-math-solution-auditor) | 数学解答步骤级错误定位 |
-| [math-paper-replay-auditor](https://github.com/yuluo554/math-paper-replay-auditor) | 数学论文结论可复现性审计 |
-| [HWS-formal-math-navigator](https://github.com/yuluo554/HWS-formal-math-navigator) | 形式化数学导航 |
-| [10-17-license-compliance-skill](https://github.com/yuluo554/10-17-license-compliance-skill) | 开源许可证传染与冲突判定 |
-| [steel-design-checker](https://github.com/yuluo554/steel-design-checker) | 钢结构连接与构件验算（GB 50017） |
-| [UHPC-Mixture-Design](https://github.com/yuluo554/UHPC-Mixture-Design) | UHPC 配合比设计 |
-| [ad-copy-compliance-skill](https://github.com/yuluo554/ad-copy-compliance-skill) | 广告文案合规扫描 + 真值基准 |
 | [medical-record-quality-checker](https://github.com/yuluo554/medical-record-quality-checker) | 病历内涵质控（形式 + 内涵双通道） |
 | [standard-radar](https://github.com/yuluo554/standard-radar) | 标准动态雷达 |
+| [steel-design-checker](https://github.com/yuluo554/steel-design-checker) | 钢结构连接与构件验算（GB 50017）；能力已由 speccalc 的 `steel-member` 继承 |
 | [awesome-dsh-plugin](https://github.com/yuluo554/awesome-dsh-plugin) | 外部 awesome 清单的 fork（上游维护） |
 
-其余历史项目已转为私有，不再对外提供。
+其余历史项目已归档或转私有，不再对外提供；本文不再链接已下线仓库。
 
 ---
 
